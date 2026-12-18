@@ -1,72 +1,52 @@
-# Hi there, I'm Ocal Kaptan 👋 (Merhaba)
-
----
-
-### 🚀 About Me
-I am a passionate **AI Engineer** and **Data Scientist** dedicated to building intelligent solutions that bridge the gap between complex data and actionable insights. With a strong background in automation and web architecture, I focus on creating robust, scalable, and user-centric applications.
-
-- 🔭 I’m currently working on **[Universal Food Wait-Time Estimator (QBite)](https://github.com/Ocalak/FoodWait)**
-- 🌱 I’m currently learning **Advanced MLOps and LLM Fine-tuning**
-- 🎓 Recently completed an intensive study on **Microservice Architectures (PrintFlow)**
-- 💬 Ask me about **Python, R, PostgreSQL, or SEO Automation**
-- ⚡ Fun fact: I love transforming traditional business workflows into automated digital experiences.
-
----
-
-### 🛠️ Tech Stack
-
-<details open>
-  <summary><b>Languages & Core</b></summary>
-  <p>
-    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-    <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R">
-    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-    <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL">
-  </p>
-</details>
-
-<details open>
-  <summary><b>Data Science & AI</b></summary>
-  <p>
-    <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
-    <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
-    <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-    <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-  </p>
-</details>
-
-<details>
-  <summary><b>Tools & Platforms</b></summary>
-  <p>
-    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-    <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js">
-    <img src="https://img.shields.io/badge/Zapier-FF4A00?style=for-the-badge&logo=zapier&logoColor=white" alt="Zapier">
-    <img src="https://img.shields.io/badge/Airtable-18BFFF?style=for-the-badge&logo=airtable&logoColor=white" alt="Airtable">
-  </p>
-</details>
-
----
-
-### 📊 GitHub Stats
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ocalak&show_icons=true&theme=tokyonight" alt="Ocal Stats" height="180">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ocalak&layout=compact&theme=tokyonight" alt="Top Languages" height="180">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+    <img alt="Öcal Kaptan — Data Scientist &amp; AI Engineer | Applied AI, forecasting and automation" src="assets/banner-dark.svg" width="100%">
+  </picture>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ocalak&theme=tokyonight" alt="GitHub Streak" />
-</p>
+[LinkedIn](https://www.linkedin.com/in/ocalkaptan123/) · [Selected repositories](#selected-public-projects)
 
----
+## About
 
-### 📫 Connect with me
+I hold an M.Sc. in Econometrics and build AI applications, automated workflows and forecasting systems. My work combines statistical modelling with Python development, API integration and deployment. I am particularly interested in practical applications of AI and forecasting in energy and business operations.
 
-<p align="center">
-  <a href="https://linkedin.com/in/ocalkaptan123/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:email@ocalkaptan.de"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
+## Currently building
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Ocalak&color=blueviolet" alt="Profile Views">
-</p>
+### TokenTailor AI — LLM cost intelligence
+
+**Independent project · Private source code · In development**
+
+TokenTailor AI is a platform for understanding LLM API usage and expenditure, forecasting future costs, identifying unusual spending patterns and evaluating cost optimization options. I have worked on the backend, statistical components, database integration and staging deployment.
+
+`Python` · `FastAPI` · `PostgreSQL` · `Docker` · `Azure`
+
+[Explore the public project showcase](https://github.com/Ocalak/tokentailor-ai-showcase) — includes a conceptual architecture, a case study and an illustrative chart using synthetic data. The application source code remains private.
+
+## Selected public projects
+
+| Project | Focus |
+| --- | --- |
+| [GridOps — Electricity Load Forecasting](https://github.com/Ocalak/de-load-forecast) | German electricity demand forecasting, model selection, anomaly monitoring and a FastAPI dashboard. |
+| [AI Automation Workflows](https://github.com/Ocalak/ai-automation-workflows) | Claude API, Airtable and n8n workflows for content generation and support triage. |
+| [Praxis AI Suite](https://github.com/Ocalak/praxis-ai-suite) | Local-first RAG and voice intake prototypes using Ollama, ChromaDB and FastAPI. |
+| [Voice AI Intake Agent](https://github.com/Ocalak/Voice-AI-Intake-Agent) | Configurable voice interviews using speech recognition and language models. |
+| [Electricity Load Forecasting — Master's Thesis](https://github.com/Ocalak/FeedForward-Neural-Network) | A 192-hour electricity demand forecasting horizon, neural networks, Optuna and SHAP. |
+| [Energy Commodity Price Modelling](https://github.com/Ocalak/Commodity-Price-Forecasting-and-Volatility-Modelling) | ARMA–GARCH, probabilistic forecast evaluation and copulas in R. |
+
+## Technical toolkit
+
+| Area | Tools and methods |
+| --- | --- |
+| Languages and data | Python, SQL, R, pandas, NumPy |
+| Applied AI | LLM APIs, RAG, Ollama, ChromaDB, faster-whisper, n8n |
+| Machine learning | scikit-learn, XGBoost, TensorFlow, Optuna, SHAP |
+| Statistics | Time-series forecasting, ARIMA, GARCH, probabilistic forecast evaluation |
+| Software and deployment | FastAPI, PostgreSQL, Docker, Git, GitHub Actions, Microsoft Azure |
+
+## Education
+
+**M.Sc. Econometrics** — TU Dortmund University, Ruhr University Bochum and University of Duisburg-Essen (joint degree programme).
+
+Master's research: weather effects in short-term electricity load forecasting using feed-forward neural networks.
